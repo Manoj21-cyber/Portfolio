@@ -783,3 +783,10 @@
             }
         }
     
+/* ===== Alignment fixes ===== */
+.timeline-item:nth-child(odd) { text-align: left; }
+.projects-grid { display: flex; flex-wrap: wrap; justify-content: center; }
+.project-card { flex: 0 1 calc((100% - 60px) / 3); min-width: 300px; height: auto; }
+@media (max-width: 768px) {
+    .project-card { flex-basis: 100%; min-width: 0; }
+}
